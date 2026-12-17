@@ -1,6 +1,6 @@
 # Does sun-exposed skin age differently?
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iRosses-omics/sun-exposed-skin-ecm/blob/main/sun_exposed_skin.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iMaryam-omics/sun-exposed-skin-ecm/blob/main/sun_exposed_skin.ipynb)
 
 A small independent pilot on public GTEx data. It compares **sun-exposed** (lower leg) and **sun-protected** (suprapubic) skin from the **same 470 donors** and asks:
 
