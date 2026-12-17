@@ -1,0 +1,18 @@
+{
+  "matched_donors":470,
+  "expressed_genes":17118,
+  "genes_fdr05":12694,
+  "genes_fdr05_absFC_gt1":66,
+  "age_counts":{
+    "25.0":36,
+    "35.0":40,
+    "45.0":67,
+    "55.0":144,
+    "65.0":161,
+    "75.0":22
+  },
+  "sex_counts":{
+    "male":320,
+    "female":150
+  }
+}
